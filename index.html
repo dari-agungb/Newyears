@@ -365,7 +365,7 @@ function hitung(){
   $('h').textContent=dua(s/86400|0); $('j').textContent=dua((s/3600|0)%24);
   $('m').textContent=dua((s/60|0)%60); $('d').textContent=dua(s%60);
   $('buka').disabled=!siap;
-  $('buka').textContent = siap ? 'Tekan untuk membuka' : 'Memuat...';
+  $('buka').textContent = siap ? 'Atau buka sekarang' : 'Memuat...';
   if(sisa===0){                       // jadwal lewat: waktu tidak ditampilkan
     $('judul').textContent='Selamat Tahun Baru';
     $('sub').hidden=$('hitung').hidden=true;
